@@ -1,8 +1,8 @@
 //! What this device puts in the folder it shares with the phone.
 //!
 //! Same shape as `ratings.rs`: one file per device, everyone reads them
-//! all and writes only their own, so Syncthing never has two writers on
-//! one file to leave a `.sync-conflict-` copy of.
+//! all and writes only their own, so ferry never has two writers on
+//! one file to leave a conflict copy of.
 //!
 //! Three things live here. The catalog — a union, never a mirror: each
 //! device adds titles separately and neither ever means "delete what I

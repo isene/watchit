@@ -187,9 +187,9 @@ set, pick the region for streaming-availability lookups:
 Press a digit and the highlighted title carries your score. Everything shared
 with the [nomad watchit app](https://github.com/isene/nomad) lives in
 `~/.watchit/sync/`, one file per device — share that folder with the
-[nomad watchit app](https://github.com/isene/nomad) over Syncthing and both
+[nomad watchit app](https://github.com/isene/nomad) over [ferry](https://github.com/isene/ferry) and both
 ends see every rating. Each device only ever writes its own file, so there is
-nothing for Syncthing to conflict over; per title, the newest rating wins.
+nothing for ferry to conflict over; per title, the newest rating wins.
 Clearing a rating is itself a timestamped event, so a clear on one device
 sticks on the other.
 

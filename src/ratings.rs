@@ -3,8 +3,8 @@
 //!
 //! Storage is one file PER DEVICE in `~/.watchit/sync/`, because that
 //! directory is shared with the phone: two devices writing the same
-//! file is exactly what makes Syncthing leave silent
-//! `.sync-conflict-…` copies that nobody ever reads. Each device
+//! file is exactly what makes ferry leave silent
+//! `(conflict, …)` copies that nobody ever reads. Each device
 //! writes only its own file and reads them all; per title, the newest
 //! timestamp wins. No conflicts possible and no merge protocol to get
 //! wrong.
